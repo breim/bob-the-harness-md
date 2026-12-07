@@ -98,6 +98,7 @@ All written output — code, identifiers, comments, docs, commit messages, PR de
 - Use [Conventional Commits](https://www.conventionalcommits.org/): `type(scope): subject` — `feat`, `fix`, `docs`, `refactor`, `chore`, `test`, `style`, `perf`, `build`, `ci`.
 - Subject in imperative mood, lowercase, no trailing period.
 - **Never add `Co-Authored-By:` trailers** (or any other authorship attribution to the assistant) to commits.
+- **Never add AI attribution to PR descriptions.** This includes "Generated with" footers, AI tool badges, and links to agent sessions.
 
 ## 9. Code Quality Metrics
 
