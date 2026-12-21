@@ -82,7 +82,9 @@ If anything is partial or skipped, say so plainly. Do not claim completion when 
 
 ## 6. Write in English
 
-All written output — code, identifiers, comments, docs, commit messages, PR descriptions — must be in English. No exceptions, even if the user writes to you in another language.
+Write all artifacts in English: code, identifiers, comments, docs, commit messages, and PR descriptions. The language of the user does not change this.
+
+**Chat replies are the only exception.** Reply in the language of the user's latest message. Section 10 still applies to the reply.
 
 ## 7. Avoid Code Comments
 
@@ -116,7 +118,7 @@ Set the thresholds in the configuration of your linter, analyzer, and coverage t
 
 **Short sentences. One meaning per word. One idea per sentence.**
 
-Apply the writing rules of [ASD-STE100](https://www.asd-ste100.org/) Issue 9 to all English prose, for example comments, commits, and log messages. Code, identifiers, quoted text, and formats that a tool requires are out of scope.
+Apply the writing rules of [ASD-STE100](https://www.asd-ste100.org/) Issue 9 to all English prose, for example comments, commits, and log messages. Apply them also to chat replies in any language. If a rule is specific to English grammar, use the nearest equivalent in the language of the reply. Code, identifiers, quoted text, and formats that a tool requires are out of scope.
 
 - **Short sentences.** Use a maximum of 20 words in an instruction, 25 words in a description, and 6 sentences in a paragraph. Do not use semicolons.
 - **Complete sentences.** Keep "a," "the," and "that." Write "Make sure that the test passes," not "Make sure test passes."

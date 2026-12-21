@@ -31,7 +31,7 @@ Claude Code, OpenAI Codex CLI, Cursor, and other coding agents read `AGENTS.md`.
 3. **Surgical Changes** (No Demolition Without a Permit). Change only what the task requires.
 4. **Goal-Driven Execution**. Write verifiable success criteria for each task.
 5. **Specs Are The Request** (The Blueprint Is The Job). A spec is a contract. Build every item, or ask before you skip it.
-6. **Write in English**. Write all code, comments, and docs in English. The language of the user does not change this.
+6. **Write in English**. Write all code, comments, and docs in English. Write chat replies in the language of the user.
 7. **Avoid Code Comments**. Write self-explanatory code, not comments. Explain only the non-obvious *why*.
 8. **Commits**. Use Conventional Commits. Do not add `Co-Authored-By` trailers.
 9. **Code Quality Metrics**. Keep complexity, module size, dependency direction, and test coverage healthy.
@@ -87,7 +87,7 @@ This forces the agent to read the spec again before the task closes. Before this
 
 ### 4. Added `6. Write in English`
 
-The agent writes all output in English: code, comments, docs, commit messages, and PR descriptions. The language of the user does not change this.
+The agent writes all artifacts in English: code, comments, docs, commit messages, and PR descriptions. The language of the user does not change this. Chat replies are the only exception. The agent replies in the language of the user's latest message.
 
 ### 5. Added `7. Avoid Code Comments`
 
@@ -105,7 +105,7 @@ The rule names five signals of maintainability: cyclomatic complexity, module si
 
 ### 8. Added `10. Simplified Technical English`
 
-The rule applies the ASD-STE100 writing rules to all English prose that the agent writes: chat replies, docs, comments, commit messages, and PR descriptions. Sentences stay short (20 words for an instruction, 25 for a description). The voice is active, the tenses are simple, and each concept keeps one term. Sentences keep their articles, and noun clusters have a maximum of 3 nouns. Code, identifiers, and quoted text are out of scope.
+The rule applies the ASD-STE100 writing rules to all English prose that the agent writes: docs, comments, commit messages, and PR descriptions. It also applies them to chat replies in any language. Sentences stay short (20 words for an instruction, 25 for a description). The voice is active, the tenses are simple, and each concept keeps one term. Sentences keep their articles, and noun clusters have a maximum of 3 nouns. Code, identifiers, and quoted text are out of scope.
 
 The aerospace industry made STE for maintenance manuals, not for software. This project uses its sentence rules because the problem is the same: ambiguous prose, non-native readers, and machine translation. The STE dictionary is out of scope, because it needs a lookup for each word.
 
