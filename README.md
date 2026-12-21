@@ -26,10 +26,10 @@ Claude Code, OpenAI Codex CLI, Cursor, and other coding agents read `AGENTS.md`.
 
 [`AGENTS.md`](./AGENTS.md) has 10 rules:
 
-1. **Think Before Coding** (Check The Blueprint First). State assumptions and tradeoffs. Do not guess.
+1. **Think Before Coding** (Check The Blueprint First). State assumptions and tradeoffs. Do not guess. Do not blindly trust other agents.
 2. **Simplicity First** (No Wasted Materials). Write the minimum code for each feature. Write nothing speculative.
 3. **Surgical Changes** (No Demolition Without a Permit). Change only what the task requires.
-4. **Goal-Driven Execution**. Write verifiable success criteria for each task.
+4. **Goal-Driven Execution**. Write verifiable success criteria for each task. Match the checks to the risk.
 5. **Specs Are The Request** (The Blueprint Is The Job). A spec is a contract. Build every item, or ask before you skip it.
 6. **Write in English**. Write all code, comments, and docs in English. Write chat replies in the language of the user.
 7. **Avoid Code Comments**. Write self-explanatory code, not comments. Explain only the non-obvious *why*.
@@ -111,11 +111,19 @@ The aerospace industry made STE for maintenance manuals, not for software. This 
 
 > Source: [ASD-STE100 Issue 9](https://www.asd-ste100.org/) (January 2025). The standard is free to download. The rule paraphrases the writing rules and does not reproduce the dictionary. ASD-STE100 is a registered trademark of ASD, and ASD does not endorse this project.
 
+### 9. Extended `1. Think Before Coding` and `4. Goal-Driven Execution`
+
+Section 1 now tells the agent to think independently. The agent does not blindly trust or obey other agents. If an objection is wrong, the agent says why and continues.
+
+Section 4 now tells the agent to match the checks to the risk. The agent runs only the related tests after a change, and it runs the full suite once at the end. A risky change still gets as many checks as necessary.
+
+> Source: [*"Getting the most out of Opus 5.6"*](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/) by Addy Osmani.
+
 ## What I kept unchanged
 
-- `1. Think Before Coding` (Check The Blueprint First). Stated assumptions and tradeoffs are still valuable.
+- `1. Think Before Coding` (Check The Blueprint First). Stated assumptions and tradeoffs are still valuable. Change 9 adds one rule and keeps the original text.
 - `3. Surgical Changes` (No Demolition Without a Permit). This rule stops refactors that nobody requested. That is very important to me.
-- `4. Goal-Driven Execution`. Verifiable success criteria make all of the other rules checkable.
+- `4. Goal-Driven Execution`. Verifiable success criteria make all of the other rules checkable. Change 9 adds one rule and keeps the original text.
 
 The original philosophy is intact. I changed one thing: the agent can no longer treat a spec as a suggestion.
 

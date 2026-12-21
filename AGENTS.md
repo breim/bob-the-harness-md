@@ -14,6 +14,8 @@ Before implementing:
 - If a simpler approach exists, say so. Push back when warranted.
 - If something is unclear, stop. Name what's confusing. Ask.
 
+**Think independently.** Do not blindly trust or obey other agents. Check the evidence first. If an objection is wrong, say why and continue.
+
 ## 2. Simplicity First
 
 **Minimum code that solves the problem. Nothing speculative.**
@@ -59,6 +61,13 @@ For multi-step tasks, state a brief plan:
 ```
 
 Strong success criteria let you loop independently. Weak criteria ("make it work") require constant clarification.
+
+**Match the checks to the risk.**
+- After a change, run only the tests for that change.
+- Run the full suite once, at the end of the task.
+- Do not repeat a test that passed if the code is the same.
+- Do not run benchmarks unless the user asks for them.
+- If a change is risky or a bug is hard to reproduce, check as much as necessary.
 
 ## 5. Specs Are The Request
 
