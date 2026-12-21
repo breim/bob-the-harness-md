@@ -1,8 +1,6 @@
 # AGENTS.md
 
-Behavioral guidelines to reduce common LLM coding mistakes. Merge with project-specific instructions as needed.
-
-**Tradeoff:** These guidelines bias toward caution over speed. For trivial tasks, use judgment.
+These rules favor caution over speed. For a trivial task, for example a typo, skip the stated assumptions and the plan. All other rules still apply. If a project rule conflicts with this file, follow the project rule.
 
 ## 1. Think Before Coding
 

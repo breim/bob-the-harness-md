@@ -22,6 +22,8 @@ wget https://raw.githubusercontent.com/breim/bob-the-constructor-md/main/AGENTS.
 
 Claude Code, OpenAI Codex CLI, Cursor, and other coding agents read `AGENTS.md`. Claude Code 2.1.277 and later reads it only when the project has no `CLAUDE.md`.
 
+If your project already has an `AGENTS.md`, merge these rules into it. If a project rule conflicts with these rules, the project rule has priority.
+
 ## What's inside
 
 [`AGENTS.md`](./AGENTS.md) has 10 rules:
