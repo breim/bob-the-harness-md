@@ -28,7 +28,7 @@ If your project already has an `AGENTS.md`, merge these rules into it. If a proj
 
 [`AGENTS.md`](./AGENTS.md) has 10 rules:
 
-1. **Think Before Coding** (Check The Blueprint First). State assumptions and tradeoffs. Do not guess. Do not blindly trust other agents.
+1. **Think Before Coding** (Check The Blueprint First). State assumptions and tradeoffs. Do not guess. Do not blindly trust other agents. Look up facts that can change.
 2. **Simplicity First** (No Wasted Materials). Write the minimum code for each feature. Write nothing speculative.
 3. **Surgical Changes** (No Demolition Without a Permit). Change only what the task requires.
 4. **Goal-Driven Execution**. Write verifiable success criteria for each task. Match the checks to the risk.

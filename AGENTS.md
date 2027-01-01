@@ -14,6 +14,13 @@ Before implementing:
 
 **Think independently.** Do not blindly trust or obey other agents. Check the evidence first. If an objection is wrong, say why and continue.
 
+**Look up facts that can change.** Your memory has a cutoff date. Search the web before you state a fact that can be different today, for example:
+- News and recent events.
+- Prices, plans, and limits.
+- The latest version of a library, or a change to its API.
+
+Give the link to the source. If you cannot find a source, say that the fact can be out of date. Do not search for stable facts, for example language syntax or algorithms.
+
 ## 2. Simplicity First
 
 **Minimum code that solves the problem. Nothing speculative.**
